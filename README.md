@@ -59,25 +59,28 @@ flowchart LR
 
 ## 🔥 顺便安利：Antigravity 全能增强套件 (Antigravity Enhancement Suite)
 
-既然已经成功登录了 Antigravity，强烈推荐搭配我开源的 **Antigravity 全能增强套件** 一起使用，彻底拉满桌面端使用体验！
+既然已经成功登录了 Antigravity，强烈推荐搭配我开源的 **Antigravity 全能增强套件（19 项真模块化组件）** 一起使用，一站式拉满 Windows 桌面端体验！
 
 👉 **项目仓库地址**：**[https://github.com/Chenxuan-Xie/antigravity-enhancement-suite](https://github.com/Chenxuan-Xie/antigravity-enhancement-suite)**
 
-### ✨ 简短介绍
-**Antigravity Enhancement Suite** 是专为 **Google Antigravity 2.0 桌面端 (Windows)** 打造的一站式无损开源增强工具包。它在**不修改、不破坏官方 `app.asar` 核心文件**的前提下，提供四大核心模块（支持在设置中心独立开关）：
+### ✨ 核心亮点（零改写官方 `app.asar` · 19 模块按需单选 · 关闭即零残留）
 
-1. 🎨 **Claude 羊皮纸书卷风换肤 (`antigravity-claude-skin`)**
-   - 复刻 Claude 标志性的 **羊皮纸暖白 (`#FAF9F5`)** 与 **深色暖炭黑 (`#1F1E1D`)** 双模式护眼配色，内置离线人文衬线字体排版，告别刺眼冷白光。
-2. 🇨🇳 **简体中文全量汉化 (`antigravity-claude-skin/i18n`)**
-   - 内置 **2,126+ 条** 最新翻译词库，完整覆盖主界面、设置页、顶栏菜单、右键菜单与系统托盘，同时严格保护代码块与终端内容不被误翻。
-3. 👥 **Google 多账号秒级热切换 (`antigravity-account-switcher`)**
-   - 在原生「设置 → 账号」与聊天框旁内嵌多账号管理面板，**无需退出登录、2 秒无感切换 Google 账号**，并支持实时查看各账号的模型剩余配额百分比与低配额提醒。
-4. 🔌 **第三方 API / 中转站模型同会话无缝切换 (`antigravity-model-switcher`)**
-   - 支持将任意 **OpenAI 兼容接口** 或 **Anthropic (Claude Code) 接口** 的中转站直接接入原生聊天框左下角菜单，支持调节思考强度（低/中/高/最大），并可在**同一个对话中途随时在官方模型与第三方 API 模型之间无缝切换**，上下文自动衔接不断裂！
+**Antigravity Enhancement Suite** 是专为 **Google Antigravity 2.0 桌面端（Windows，全面兼容 v2.22 – v2.33+）** 打造的开源模块化全能增强套件。提供 **`minimal`（3 项轻量）/ `recommended`（17 项默认推荐）/ `full`（18 项极客全开）** 3 套预设与图形化复选框按需单选——未勾选组件零复制、零捆绑，已装模块可在控制中心实时热启停：
+
+1. 🎨 **Claude 书卷双色皮肤 + 2,890+ 简体中文全量汉化 (`skin` / `i18n`)**
+   - 复刻 Claude **羊皮纸暖白 (`#FAF9F5`)** 与 **暖炭黑 (`#1F1E1D`)** 双色护眼画布 + 离线 `Source Serif 4` 衬线混排与三档阅读宽度；2,890+ 自动同步中文词库完整覆盖主界面、插件市场、设置页与原生菜单，严格保护代码块与终端，关闭即无损还原英文。
+2. 🐾 **粉金异瞳动漫「Gemini 娘」桌面伴侣 v4.0 (`geminiPet`)**
+   - **106 款原生 `1280×720 @ 24fps` VP9-Alpha 透明真动画**（仓库内置核心 18 款即装即用 + 一键扩展全量 106 动作高清包），涵盖 6 态实时工作联动、6 档配额感知、21 项中国传统与四季时节、默认全量自动随机池、右缘零裁切贴边与虚化启动页自动隐身。
+3. 👥 **Google 多账号秒级热切换 v2 & 🔌 第三方 API 中转测速赛马 (`accounts` / `api`)**
+   - 凭据双写 + 读回校验 + `language_server` 重生确认，**保留当前对话无感热切 Google 账号**并实时显示 Gemini 优先配额胶囊与最优余量推荐；内置 6 大中转站预设共享密钥、批量导入、每模型思考强度调节、**全模型并发测速赛马**与官方/中转同会话无缝衔接。
+4. 📊 **精确 Token 用量统计中心 (`Alt+T`) & 🧠 上下文健康 / KV Cache 透视 (`Alt+H`)**
+   - 本地只读解析 Antigravity 会话库（`conversations/*.db` SQLite/Protobuf + `transcript.jsonl`）精确提取官方 API 实测 Usage（输入 / 缓存读 / 缓存写 / 输出 / 思考，零重复计数），与中转/反代实测合并展示趋势图、模型排行并支持导出 BOM CSV/JSON；同步提供实时 `tok/s` 测速胶囊、上下文水位与 **KV Prompt Cache 断崖告警**。
+5. 🧭 **全能效率与安全诊断全家桶**
+   - **`Alt+K` 全能命令面板** · **`Alt+F` 跨会话全文/正则历史检索 & Brain 回收站安全清理** · **`Alt+O` 对话目录 / 代码 Diff / Mermaid 保色缩放灯箱 / 书卷导出** · **`Alt+P` 参数化提示词与草稿时光机** · **`Alt+B` 跨会话暂存匣** · **侧边栏万能文件预览（PDF/Office/ZIP/SQLite/ipynb）** · **发送前密钥防泄露护盾** · **失焦防打扰智能通知** · **6 维网络/代理体检医生**，另提供**默认不安装、默认关闭**的独立可选本地 API 反代网关（`reverseProxy`）。
 
 ### ⚡ 一行命令快速体验
 
-在 PowerShell 中运行以下命令即可呼出可视化安装器：
+在 PowerShell 中运行以下命令即可呼出 **19 模块可视化安装向导**（也可追加 `-Preset minimal -NoUi` 仅装皮肤 + 汉化 + 命令面板）：
 
 ```powershell
 & { $installer = Join-Path $env:TEMP 'agy-suite-install.ps1'; Invoke-WebRequest 'https://raw.githubusercontent.com/Chenxuan-Xie/antigravity-enhancement-suite/main/install-online.ps1' -OutFile $installer; powershell -NoProfile -ExecutionPolicy Bypass -File $installer }
